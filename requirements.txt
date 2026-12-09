@@ -1,4 +1,6 @@
 trimesh
+cascadio
+lxml
 numpy
 networkx
 pathlib
